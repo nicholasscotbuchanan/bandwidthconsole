@@ -9,3 +9,5 @@ packaging/resources/bwconsole.iconset/
 config.mk
 build/
 *.tar.gz
+.claude/
+.vscode/
